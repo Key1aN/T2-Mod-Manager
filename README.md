@@ -69,7 +69,12 @@ mod payloads and/or deltas plus a manifest.
 
 ## Licensing
 
-A public software license has not yet been selected. Choose and review one
-before accepting external code contributions or publishing this project as
-open source. Third-party and game-derived material must be reviewed
-independently.
+The original T2 Mod Manager source code and documentation are licensed under
+the [MIT License](LICENSE).
+
+Copyright (c) 2026 Key1aN.
+
+Third-party components remain subject to their respective licenses. The MIT
+License does not grant rights to original game files, copyrighted game assets,
+or third-party material that the project does not have permission to license.
+Game-derived mod payloads and binary patches must be assessed separately.
